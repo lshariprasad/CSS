@@ -38,3 +38,21 @@ It demonstrates how **CSS alone** can handle layouts, animations, responsiveness
 3. Link it in your HTML file:  
    ```html
    <link rel="stylesheet" href="style.css">
+
+
+## Chapter index
+
+The root folders are kept as the original lesson names:
+
+- Foundations: Chapter 1 - css, Chapter 2, Chapter 3 - Colors, Chapter 4 - Units and Sizes, Chapter 5 - Box Model, Chapter 6 - Typography, Chapter 7 - Styling Links, Chapter 8 - List Styles.
+- Layout and positioning: Chapter 9 - Project, Chapter 10 - Dispay, Chapter 11 - Float, Chapter 12 - Column, Chapter 13 - Example, Chapter 13 - Position, Chapter 14 - Flexbox, Chapter 15 - Grid Layout.
+- Media and effects: Chapter 16 - Images, Chapter 17 - Media Queries, Chapter 18 - Card Project, Chapter 19 - Pseudo Selectors, Chapter 20 - Variables, Chapter 22 - Animation.
+
+Most lessons have their own HTML entry file and stylesheet. Open the HTML file for the lesson you want to inspect; keep relative image and stylesheet paths intact.
+
+## Contributing and verification
+
+- Keep each lesson isolated in its existing folder.
+- Preserve original lesson names and assets; use additive updates.
+- Test layout changes at narrow and wide viewport sizes in a browser.
+- Run python3 scripts/check_markdown_links.py before submitting documentation changes.
